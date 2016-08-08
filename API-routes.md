@@ -18,7 +18,7 @@ _Users connected_
 * GET      /api/users/:id/groups                               - Get all groups of the given user
 * GET      /api/users/:userId/groups/:groupId                  - Get the given group of the given user 
 * DELETE   /api/users/:userId/groups/:groupId                  - Remove given group from the given user                       
-*                                                              
+                                                           
 _Groups connected_                                           
 * POST     /api/groups                                         - Create a new group
 * GET      /api/groups                                         - Get all groups
@@ -27,7 +27,7 @@ _Groups connected_
 * DELETE   /api/groups/:id                                     - Delete the given group
 * GET      /api/groups/:id/users                               - Get all users in the given group
 * GET 	 /api/groups/:id/routes                              - Get all routes in the given group
-*                                                              
+                                                             
 _Routes connected_                                         
 * POST     /api/routes                                         - Create a new route
 * GET      /api/routes                                         - Get all routes
