@@ -1,6 +1,6 @@
 # Routes
 
-Users connected
+_Users connected_
 * POST     /api/users                  		             - Create new user
 * GET      /api/users                  		             - Get all users
 * PUT      /api/users/:id              		             - Update the given user
@@ -19,7 +19,7 @@ Users connected
 * GET      /api/users/:userId/groups/:groupId                  - Get the given group of the given user 
 * DELETE   /api/users/:userId/groups/:groupId                  - Remove given group from the given user                       
 *                                                              
-Groups connected                                           
+_Groups connected_                                           
 * POST     /api/groups                                         - Create a new group
 * GET      /api/groups                                         - Get all groups
 * GET      /api/groups/:id                                     - Get group with the given id
@@ -28,7 +28,7 @@ Groups connected
 * GET      /api/groups/:id/users                               - Get all users in the given group
 * GET 	 /api/groups/:id/routes                              - Get all routes in the given group
 *                                                              
-Routes connected                                           
+_Routes connected_                                         
 * POST     /api/routes                                         - Create a new route
 * GET      /api/routes                                         - Get all routes
 * GET      /api/routes/:id                                     - Get the route with the given id
