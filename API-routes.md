@@ -1,4 +1,4 @@
-// Routes
+# Routes
 
 //Users connected
 POST     /api/users                  				         - Create new user
